@@ -93,9 +93,8 @@ st.write(
 )
 
 st.info(
-    "Disclaimer: This tool provides an automated prediction. "
-    "It does not independently verify facts. Always cross-check "
-    "news with reliable sources."
+    "This application provides a machine-learning prediction. "
+    "It does not independently verify news sources or facts."
 )
 
 st.caption("Developed by Farhana Sana")
